@@ -454,7 +454,7 @@ $$ language sql immutable;
 ```kotlin
 val data = supabase.from("books").select {
     filter {
-        textSearch("title_description", "title", TextSearchType.NONE)
+        textSearch("title_description", "little", TextSearchType.NONE)
     }
 }
 ```
@@ -569,7 +569,7 @@ let response = try await client
 ```kotlin
 val data = supabase.from("books").select {
     filter {
-        textSearch("description", "'title' & 'big'", TextSearchType.NONE)
+        textSearch("description", "'little' & 'big'", TextSearchType.NONE)
     }
 }
 ```
@@ -671,7 +671,7 @@ let response = try await client
 ```kotlin
 val data = supabase.from("books").select {
     filter {
-        textSearch("description", "'title' | 'big'", TextSearchType.NONE)
+        textSearch("description", "'little' | 'big'", TextSearchType.NONE)
     }
 }
 ```
@@ -1016,7 +1016,7 @@ let response = try await client
 ```kotlin
 val data = supabase.from("books").select {
     filter {
-        textSearch("fts", "'title' & 'big'", TextSearchType.NONE)
+        textSearch("fts", "'little' & 'big'", TextSearchType.NONE)
     }
 }
 ```
