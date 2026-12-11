@@ -134,7 +134,7 @@ It's possible to use a global `.npmrc` in the `/supabase/functions` directory fo
 
 Add your registry details in the `.npmrc` file. Follow [this guide](https://docs.npmjs.com/cli/v10/configuring-npm/npmrc/) to learn more about the syntax of npmrc files.
 
-```bash
+```ini
 # /my-function/.npmrc
 @myorg:registry=https://npm.registryhost.com
 //npm.registryhost.com/:_authToken=VALID_AUTH_TOKEN
@@ -142,7 +142,7 @@ Add your registry details in the `.npmrc` file. Follow [this guide](https://docs
 
 After configuring your `.npmrc`, you can import the private package in your function code:
 
-```bash
+```ts
 import package from 'npm:@myorg/private-package@v1.0.1'
 ```
 

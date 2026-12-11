@@ -44,7 +44,7 @@ https://supabase.com/dashboard/project/<project-id>
 If you're using an existing Supabase project, you might have made schema changes through the Dashboard.
 Run the following command to pull these changes before making local schema changes from the CLI:
 
-```sql
+```bash
 supabase db pull --remote
 ```
 
@@ -335,13 +335,13 @@ The GitHub Actions runner will deploy your existing migrations to the staging pr
 
 Alternatively, you can also apply migrations through your local CLI to a linked remote database.
 
-```sql
+```bash
 supabase db push --remote
 ```
 
 Once pushed, check that the migration version is up to date for both local and remote databases.
 
-```sql
+```bash
 supabase migration list --remote
 ```
 
